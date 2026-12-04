@@ -16,7 +16,6 @@ on automation and self-hosted dev environments.
 | [labstag](https://github.com/labstag/core) | website built with Symfony | [![CI](https://github.com/labstag/core/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/labstag/core/actions) | [![Version](https://img.shields.io/github/package-json/v/labstag/core)](https://github.com/labstag/core/blob/develop/package.json) |
 | [retroverse](https://github.com/koromerzhin/retroverse) | The Universal Video Game Collection Companion | [![CI](https://github.com/koromerzhin/retroverse/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/koromerzhin/retroverse/actions) | [![Version](https://img.shields.io/github/package-json/v/koromerzhin/retroverse)](https://github.com/koromerzhin/retroverse/blob/develop/package.json) |
 | [repoflow](https://github.com/koromerzhin/repoflow) | multi-repo GitHub supervision app | [![CI](https://github.com/koromerzhin/repoflow/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/koromerzhin/repoflow/actions) | — |
-| [astralis](https://github.com/koromerzhin/astralis) | game project in development | [![CI](https://github.com/koromerzhin/astralis/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/koromerzhin/astralis/actions) | — |
 | [tinymm](https://github.com/koromerzhin/tinymm) | movie & series CSV export for TinyMediaManager | — | — |
 <!-- markdownlint-restore -->
 <!-- prettier-ignore-end -->
